@@ -1,0 +1,238 @@
+  body{
+    font-family: "montserrat";
+}
+#title{
+    background-color: #ff4c68;
+    color:#fff;
+} 
+h1{
+    font-family:"montserrat-black";
+    font-size:3.5rem;
+    line-size:1.5
+
+}
+.container-fluid{
+    padding: 3% 15% 7%;
+}
+h2{
+    font-family: "montserrar-bold";
+    font-size: 3rem;
+    line-height: 1.5;
+    color: #fff;
+}
+
+
+h3{
+    font-family:" Montserrat-Bold";
+    font-size: 1.5rem;
+}
+p{
+    color: #8f8f8f;
+}
+.navbar{
+    padding-bottom: 4.5rem;
+}
+.navbar-brand{
+    font-family: "ubuntu";
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+.nav-item{
+    padding: 18px;
+}
+.nav-link{
+    font-size: 1.2rem;
+    font-size: "montserrat-light";
+}
+.download-button{
+    margin: 5% 3% 0% 5%;
+}
+.title-image{
+    width: 60%;
+    transform: rotate(25deg);
+    position: relative;
+    right: 30%;
+}
+#features{
+    padding: 7% 15%;
+    background-color: #ff4c68;
+.feature-box{
+    text-align:center;
+    padding: 5%;
+
+
+}
+}
+/* General styling */
+.feature-box {
+  text-align: center;
+  padding: 30px;
+  transition: transform 0.3s ease;
+}
+
+.feature-box i {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+
+/* Hover lift */
+.feature-box:hover {
+  transform: translateY(-10px);
+}
+
+/* Unique colors per box */
+.feature-box:nth-child(1) i {
+  color: #28a745; /* Green for Easy to use */
+}
+
+.feature-box:nth-child(2) i {
+  color: #007bff; /* Blue for Elite Clientele */
+}
+
+.feature-box:nth-child(3) i {
+  color: #dc3545; /* Red for Guaranteed to work */
+}
+
+/* Optional animations */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+#testimonials{
+    padding: 7% 15%;
+    text-align: center;
+    background-color: #ef872e;
+}
+.testimonial-image{
+    width: 10%;
+    border-radius: 100%;
+    margin: 20px;
+}
+#press{
+    background-color:#ef872e ;
+    text-align: center;
+    padding-bottom: 3%;
+}
+.press-logo{
+    width: 15%;
+    max-width: 20px 20px 50px;
+}
+/* Center the testimonial content */
+#testimonials {
+  text-align: center;
+  padding: 3rem 1rem;
+  background-color: #f9f9f9; /* soft background */
+}
+
+/* Style the testimonial text */
+.testimonial-text, 
+#testimonials h2 {
+  font-size: 1.5rem;
+  font-style: italic;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+/* Profile images */
+.testimonial-image {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%; /* makes it circular */
+  margin: 1rem auto;
+  border: 4px solid #ddd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Name and location */
+#testimonials em {
+  display: block;
+  font-size: 1rem;
+  color: #777;
+  margin-top: 0.5rem;
+}
+
+/* Carousel controls */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #333; /* dark icons */
+  border-radius: 50%;
+  padding: 10px;
+}
+/* General pricing section */
+.pricing .card {
+  border: 1px solid #ddd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+@media (max-width:1028px) {
+  #title {
+    text-align: center;
+  }
+  .title-image{
+    position: static; 
+    transform: rotate(0);
+
+  }
+  img{
+    width: 50%;
+  }
+  
+}
+
+
+
+/* Subtext */
+
+
+/* Footer */
+#footer {
+  padding: 7% 15%;
+  text-align: center;
+}
+
+/* Media query for laptops/desktops */
+@media (min-width: 1024px) {
+  #cta img {
+    max-width: 50%;  /* shrink image on larger screens */
+  }
+}
+
+
+.pricing .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Card headers */
+.pricing .card-header {
+  background-color: #f8f9fa;
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+/* Price styling */
+.pricing .card-body h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Popular plan highlight */
+.pricing .card.popular {
+  border: 2px solid #007bff;
+  box-shadow: 0 10px 25px rgba(0,123,255,0.2);
+}
+
+.pricing .card.popular .card-header {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.pricing .card.popular .btn {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+
+ 
